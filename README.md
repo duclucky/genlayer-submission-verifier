@@ -41,7 +41,9 @@ Duplicate risk is reported separately as `low`, `medium`, or `high`. The final v
 
 No installation, wallet, API, or server is required.
 
-1. Open `frontend/index.html` directly in Chrome, Edge, Firefox, or Safari.
+**Live demo:** [https://genlayer-submission-verifier.vercel.app/](https://genlayer-submission-verifier.vercel.app/)
+
+1. Open the live demo above, or open `frontend/index.html` directly in Chrome, Edge, Firefox, or Safari.
 2. Click **Generic bounty app**, then **Generate readiness review**.
 3. Note the duplicate-risk badge, verdict, recommendation, and score breakdown.
 4. Load **Strong GenLayer-native verifier** and compare the result.

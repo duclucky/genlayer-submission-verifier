@@ -2,11 +2,11 @@
 
 ## Project links
 
-- Frontend demo URL or local demo note: `[FRONTEND_DEMO_URL_OR_LOCAL_DEMO_NOTE]`
-- Demo video: `[DEMO_VIDEO_URL]`
+- Frontend demo: [https://genlayer-submission-verifier.vercel.app/](https://genlayer-submission-verifier.vercel.app/)
+- Demo video: [https://github.com/duclucky/genlayer-submission-verifier/blob/main/media/originalayer_demo.mp4](https://github.com/duclucky/genlayer-submission-verifier/blob/main/media/originalayer_demo.mp4)
 - Repository video file: `media/originalayer_demo.mp4`
 - Browser slideshow fallback: `media/demo_slides.html`
-- GitHub repository: `[GITHUB_REPO_URL]`
+- GitHub repository: [https://github.com/duclucky/genlayer-submission-verifier](https://github.com/duclucky/genlayer-submission-verifier)
 - Deployed contract address: `[DEPLOYED_CONTRACT_ADDRESS]`
 - Deployment transaction hash: `[TRANSACTION_HASH]`
 - Network: `[NETWORK]`
