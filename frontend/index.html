@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OriginaLayer helps GenLayer builders review submission readiness, originality, ecosystem fit, and duplicate risk before they submit.">
+  <title>OriginaLayer — GenLayer Submission Readiness</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="OriginaLayer home">
+      <span class="brand-mark" aria-hidden="true">O</span>
+      <span>OriginaLayer</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#how-it-works">How it works</a>
+      <a href="#score-guide">Scoring</a>
+      <a class="nav-cta" href="#review">Review a project</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <div class="status-pill"><span></span> Built for GenLayer builders</div>
+        <h1>Make your submission <em>judge-ready.</em></h1>
+        <p class="hero-lede">OriginaLayer reviews your project before the portal does—surfacing missing proof, weak GenLayer fit, generic positioning, and duplicate risk while there is still time to fix them.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#review">Check my project <span>→</span></a>
+          <a class="secondary-link" href="#score-guide">See how scoring works</a>
+        </div>
+        <ul class="trust-list" aria-label="Product benefits">
+          <li>Instant structured review</li>
+          <li>No wallet required</li>
+          <li>Explainable 100-point rubric</li>
+        </ul>
+      </div>
+
+      <aside class="hero-preview" aria-label="Example readiness snapshot">
+        <div class="preview-topline"><span>Readiness snapshot</span><span class="preview-live">Demo</span></div>
+        <div class="preview-score"><strong>92</strong><span>/100</span></div>
+        <div class="preview-verdict"><span class="signal-dot"></span><div><small>Verdict</small><strong>Excellent submission</strong></div></div>
+        <div class="preview-bars" aria-hidden="true">
+          <span style="--width: 100%"></span>
+          <span style="--width: 94%"></span>
+          <span style="--width: 88%"></span>
+          <span style="--width: 80%"></span>
+        </div>
+        <p>Strong evidence, clear GenLayer necessity, and a differentiated builder problem.</p>
+      </aside>
+    </section>
+
+    <section id="how-it-works" class="how-it-works shell" aria-labelledby="how-title">
+      <div class="section-intro">
+        <span class="section-label">Why builders use it</span>
+        <h2 id="how-title">A pre-flight check for high-stakes submissions.</h2>
+        <p>Hackathon and grant reviewers need more than a clever idea. OriginaLayer helps you show a complete product, a defensible reason for GenLayer, and a credible point of difference.</p>
+      </div>
+      <div class="steps">
+        <article><span>01</span><h3>Describe the build</h3><p>Share the pitch, repository, demo, architecture, evidence, and intended on-chain outcome.</p></article>
+        <article><span>02</span><h3>Get a structured review</h3><p>See readiness scores, duplicate risk, a plain-language verdict, and the weakest areas.</p></article>
+        <article><span>03</span><h3>Improve before submitting</h3><p>Use the recommendation to sharpen proof, GenLayer fit, differentiation, and demo clarity.</p></article>
+      </div>
+    </section>
+
+    <section id="score-guide" class="score-section shell" aria-labelledby="score-title">
+      <div class="section-intro compact">
+        <span class="section-label">The 100-point rubric</span>
+        <h2 id="score-title">Every score answers a judge’s question.</h2>
+      </div>
+      <div class="score-guide">
+        <article><div><span class="metric-number">30</span><span class="metric-name">Completeness</span></div><p>Can a reviewer inspect, run, and understand the project from the evidence provided?</p></article>
+        <article><div><span class="metric-number">30</span><span class="metric-name">GenLayer fit</span></div><p>Does it genuinely require Intelligent Contracts, AI judgment, web evidence, or subjective consensus?</p></article>
+        <article><div><span class="metric-number">25</span><span class="metric-name">Originality</span></div><p>Is the problem specific and differentiated instead of another generic escrow, bounty, or oracle?</p></article>
+        <article><div><span class="metric-number">15</span><span class="metric-name">Presentation</span></div><p>Is the pitch, architecture, demo flow, and roadmap easy for a judge to follow?</p></article>
+      </div>
+      <div class="risk-explainer"><strong>Duplicate risk is separate from the score.</strong><span>It flags generic patterns that can weaken an otherwise complete submission.</span></div>
+    </section>
+
+    <section id="review" class="review-section shell" aria-labelledby="review-title">
+      <div class="review-heading">
+        <div><span class="section-label">Try the webapp</span><h2 id="review-title">Review a GenLayer project</h2></div>
+        <p>Use a sample for a quick judge demo, or paste your own project details.</p>
+      </div>
+
+      <div class="workspace">
+        <form id="project-form" class="panel form-panel">
+          <div class="panel-heading">
+            <div><span class="step-badge">01</span><div><h3>Project details</h3><p>Give the reviewer enough evidence to make a fair call.</p></div></div>
+            <button class="text-button" type="reset">Clear</button>
+          </div>
+
+          <div class="samples" aria-label="Load a sample project">
+            <span>Load a sample</span>
+            <button id="sample-generic" class="sample-button" type="button">Generic bounty app</button>
+            <button id="sample-strong" class="sample-button" type="button">Strong GenLayer-native verifier</button>
+          </div>
+
+          <label for="title">Project title <span>Required</span></label>
+          <input id="title" name="title" required placeholder="e.g. OriginaLayer">
+
+          <label for="description">Project description <span>Required</span></label>
+          <textarea id="description" name="description" required rows="9" placeholder="Explain the problem, GenLayer-native mechanism, evidence, state transition, architecture, demo flow, limitations, and roadmap."></textarea>
+          <div class="field-hint"><span>Specific evidence earns stronger signals than broad claims.</span><span id="description-count">0 words</span></div>
+
+          <div class="field-grid">
+            <div><label for="repo_url">Repository URL</label><input id="repo_url" name="repo_url" type="url" placeholder="https://github.com/..."></div>
+            <div><label for="demo_url">Demo or video URL</label><input id="demo_url" name="demo_url" type="url" placeholder="https://..."></div>
+          </div>
+          <label for="category">Category <span>Required</span></label>
+          <input id="category" name="category" required placeholder="e.g. Builder tooling">
+
+          <button class="primary-button" type="submit"><span>Generate readiness review</span><span aria-hidden="true">→</span></button>
+          <p class="form-footnote">This MVP evaluates the text you provide. It does not fetch or verify external URLs.</p>
+        </form>
+
+        <section id="result" class="panel result-panel is-empty" aria-live="polite" aria-label="Readiness review result">
+          <div class="empty-state">
+            <span class="empty-icon" aria-hidden="true">◎</span>
+            <span class="section-label">Readiness review</span>
+            <h3>Your result will appear here.</h3>
+            <p>Load the strong and generic samples to show judges how the verdict responds to project quality and duplicate risk.</p>
+            <div class="empty-metrics"><span>Completeness</span><span>GenLayer fit</span><span>Originality</span><span>Presentation</span></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="protocol-note shell">
+      <div><span class="section-label">Under the webapp</span><h2>Deterministic today. Intelligent Contract tomorrow.</h2></div>
+      <p>The browser demo mirrors a dependency-free Python scoring reference. A production GenLayer version can replace keyword signals with validator-mediated LLM judgment, cited web evidence, and consensus-backed review state.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer shell"><a class="brand" href="#top"><span class="brand-mark">O</span><span>OriginaLayer</span></a><p>Pre-submission intelligence for GenLayer builders.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
